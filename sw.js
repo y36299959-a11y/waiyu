@@ -1,5 +1,5 @@
 const prefix='waiyu-'+self.registration.scope+'-';
-const cacheName=prefix+'8981ff13d4e14d6d';
+const cacheName=prefix+'17947acbb8022a47';
 const root=new URL('./',self.location.href).href;
 const files=['./','./index.html','./app.js','./style.css','./manifest.webmanifest',
   './assets/day.webp','./assets/night.webp','./assets/day-wide.webp','./assets/night-wide.webp',
